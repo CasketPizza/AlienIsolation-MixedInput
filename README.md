@@ -107,15 +107,17 @@ cases at two DLL bases. Validation never launches the game or loads the ASI.
 ## Installation
 
 Copy one built `AlienIsolation.MixedInput.asi` beside `AI.exe`. An ASI loader is
-also required. Nexus release archives include Ultimate ASI Loader for users who
-do not already have a compatible loader.
+also required. Release downloads provide Ultimate ASI Loader as a separate
+`xinput1_3.dll` asset for users who do not already have a compatible loader. If
+you would rather obtain it from its author, download it from the
+[official Ultimate ASI Loader release](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/tag/v9.0.0).
 
 ## Licence and third-party software
 
 The Mixed Input source is released under the MIT License; see `LICENSE`.
 
 Ultimate ASI Loader is a separate project by ThirteenAG and is not built from or
-stored in this repository. Release archives may bundle an unmodified loader
+stored in this repository. Release downloads may provide an unmodified loader
 binary under its MIT License. See `THIRD_PARTY_NOTICES.md`.
 
 ## Acknowledgements

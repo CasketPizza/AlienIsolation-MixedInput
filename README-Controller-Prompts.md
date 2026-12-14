@@ -23,10 +23,18 @@ or replace the game's UI.
 
 ## Installation
 
-Copy `AlienIsolation.MixedInput.asi` beside `AI.exe`. If no ASI loader is
-installed, also copy the bundled `xinput1_3.dll`.
-If `xinput1_3.dll` already exists, keep the existing loader rather than
-overwriting it.
+Copy `AlienIsolation.MixedInput.asi` beside `AI.exe`. An ASI loader is required.
+If you do not already have one, download `xinput1_3.dll` from the same release
+and copy it beside `AI.exe` too. If `xinput1_3.dll` already exists, keep the
+existing loader rather than overwriting it.
+
+The provided loader is the unmodified x86 build of Ultimate ASI Loader 9.0.0 by
+ThirteenAG. If you would rather obtain it from its author, download it from the
+official release instead:
+
+<https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/tag/v9.0.0>
+
+`THIRD_PARTY_NOTICES.md` lists the official archive and binary hashes.
 
 This distribution build is always enabled. It reads no INI file and creates no
 log file. Remove the ASI while the game is closed to disable it.
